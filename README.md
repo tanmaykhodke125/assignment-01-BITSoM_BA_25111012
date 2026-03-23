@@ -25,6 +25,3 @@ This repository contains the implementation of a comprehensive database assignme
 - **MongoDB Queries:** Designed for the MongoDB Shell or Compass.
 - **Vector DB:** The `embeddings_demo.ipynb` file is optimized for Google Colab.
 - **DuckDB:** Queries can be run directly against the raw files using the DuckDB CLI.
-
----
-*Developed for BITSoM Database Management Course.*
