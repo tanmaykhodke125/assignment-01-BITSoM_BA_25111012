@@ -1,0 +1,9 @@
+## Architecture Recommendation
+
+For a fast-growing food delivery startup that collects GPS location logs, customer text reviews, payment transactions, and restaurant menu images, I would strongly recommend a **Data Lakehouse** architecture, and here are three specific reasons why.
+
+**Reason 1 — Extreme Data Variety.** The startup generates four fundamentally different data types simultaneously: structured payment transactions (rows and columns), semi-structured GPS coordinate streams (time-series JSON), unstructured text reviews, and binary image files of restaurant menus. A traditional **Data Warehouse** (e.g., Redshift or BigQuery) only handles clean, structured tabular data well — raw images and free-form text cannot be stored there. A pure **Data Lake** (e.g., AWS S3) can store everything in any format, but offers no built-in query engine or schema enforcement, making it hard to run SQL analytics on payment data. A **Data Lakehouse** (e.g., Databricks with Delta Lake, or Apache Iceberg on S3) uniquely handles all four data types in a single platform.
+
+**Reason 2 — ACID Transactions on Raw Data.** Payment data requires strict ACID guarantees — a double-charge or missing refund is a business-critical failure. Modern lakehouses like Delta Lake support ACID transactions directly on Parquet files, giving the startup the reliability of a transactional database without needing a separate OLTP system for all financial records.
+
+**Reason 3 — Scalability for AI/ML Workloads.** The startup will eventually want to train recommendation models (using review text), predict delivery times (using GPS logs), and do image recognition on menu photos. A lakehouse keeps all this raw training data in one place, accessible to ML frameworks like Spark and PyTorch. A Data Warehouse is optimised only for BI queries, not large-scale ML feature engineering. This makes the lakehouse the most future-proof choice for a data-driven food delivery platform.
