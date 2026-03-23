@@ -1,0 +1,36 @@
+[
+  {
+    "product_id": "ELEC-101",
+    "name": "Pro-Gaming 4K Monitor",
+    "category": "Electronics",
+    "price": 28500,
+    "specs": {
+      "warranty_years": 3,
+      "voltage": "240V",
+      "panel": "OLED"
+    },
+    "stock": 15
+  },
+  {
+    "product_id": "CLOT-202",
+    "name": "Oversized Cotton Hoodie",
+    "category": "Clothing",
+    "price": 2200,
+    "attributes": {
+      "sizes": ["S", "M", "L", "XL"],
+      "material": "100% Organic Cotton",
+      "color": "Midnight Blue"
+    }
+  },
+  {
+    "product_id": "GROC-303",
+    "name": "Greek Yogurt - Blueberry",
+    "category": "Groceries",
+    "price": 120,
+    "details": {
+      "expiry_date": "2024-12-10",
+      "weight": "200g",
+      "nutritional_info": { "calories": 150, "protein_g": 12 }
+    }
+  }
+]
